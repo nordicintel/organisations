@@ -1323,7 +1323,8 @@
       "name": "Off We Gooo"
     },
     "https://opendata.vasteras.se/store/1/resource/1": {
-      "name": "Västerås stad"
+      "name": "Västerås stad",
+      "type": "http://purl.org/adms/publishertype/RegionalAuthority"
     },
     "https://researchdata.se/catalogue?principal=commission-of-the-european-communities": {
       "name": "Commission of the European Communities",
@@ -1448,6 +1449,10 @@
     },
     "https://ror.org/033003e23": {
       "name": "University of Tampere",
+      "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
+    },
+    "https://ror.org/04ev03g22": {
+      "name": "SciLifeLab",
       "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
     },
     "https://ror.org/04gjptv97": {

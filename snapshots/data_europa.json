@@ -5368,6 +5368,19 @@
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/NationalAuthority"
   },
+  "https://metadatakatalog.huddinge.se/store/5/resource/19": {
+    "catalogue": [
+      "oppnadata"
+    ],
+    "names": {
+      "sv": "SCB"
+    },
+    "roles": [
+      "creator"
+    ],
+    "same_as": [],
+    "type": "http://purl.org/adms/publishertype/NationalAuthority"
+  },
   "https://metadatakatalog.huddinge.se/store/5/resource/20": {
     "catalogue": [
       "oppnadata"
@@ -5566,12 +5579,13 @@
       "oppnadata"
     ],
     "names": {
-      "und": "Västerås stad"
+      "sv": "Västerås stad"
     },
     "roles": [
       "publisher"
     ],
-    "same_as": []
+    "same_as": [],
+    "type": "http://purl.org/adms/publishertype/RegionalAuthority"
   },
   "https://researchdata.se/catalogue?principal=commission-of-the-european-communities": {
     "catalogue": [
@@ -6019,6 +6033,21 @@
     "names": {
       "en": "University of Tampere",
       "sv": "University of Tampere"
+    },
+    "roles": [
+      "publisher"
+    ],
+    "same_as": [],
+    "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
+  },
+  "https://ror.org/04ev03g22": {
+    "catalogue": [
+      "oppnadata"
+    ],
+    "homepage": "https://scilifelab.se",
+    "names": {
+      "en": "SciLifeLab",
+      "sv": "SciLifeLab"
     },
     "roles": [
       "publisher"
