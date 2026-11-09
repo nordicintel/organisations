@@ -1,6 +1,6 @@
 {
   "count": 1037,
-  "generated": "2026-10-13",
+  "generated": "2026-11-09",
   "organisation": {
     "SE0123456789": {
       "id": "SE0123456789",
@@ -5934,6 +5934,10 @@
       "status": "active"
     },
     "SE2021003476": {
+      "alias": [
+        "Statens arbetsgivarverk",
+        "Statens avtalsverk"
+      ],
       "department": "Finansdepartementet",
       "email": "registrator@arbetsgivarverket.se",
       "established": "1979-01-01",
@@ -26742,7 +26746,6 @@
     },
     "SE2321000040": {
       "alias": [
-        "Landstinget i Östergötland",
         "Region Östergötland",
         "Östergötlands läns landsting"
       ],

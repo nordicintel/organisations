@@ -39,7 +39,10 @@
     "kind": "myndighet",
     "label": "Arbetsgivarverket",
     "label_en": "Swedish Agency for Government Employers",
-    "names": [],
+    "names": [
+      "Statens arbetsgivarverk",
+      "Statens avtalsverk"
+    ],
     "orgnr": "2021003476",
     "replaced_by": []
   },
@@ -4699,12 +4702,11 @@
     "replaced_by": []
   },
   "Q3231915": {
-    "inception": "2015-01-01T00:00:00Z",
+    "inception": "1863-01-01T00:00:00Z",
     "kind": "region",
     "label": "Region Östergötland",
     "label_en": "Region Östergötland",
     "names": [
-      "Landstinget i Östergötland",
       "Östergötlands läns landsting"
     ],
     "orgnr": "2321000040",
@@ -4733,6 +4735,7 @@
     "replaced_by": []
   },
   "Q3232214": {
+    "inception": "1863-01-01T00:00:00Z",
     "kind": "region",
     "label": "Region Västmanland",
     "label_en": "Region Västmanland",
