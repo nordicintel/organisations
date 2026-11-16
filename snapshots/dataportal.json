@@ -1178,6 +1178,10 @@
       "name": "Kommunstyrelsens kontor",
       "type": "http://purl.org/adms/publishertype/LocalAuthority"
     },
+    "https://catalog.sodertalje.se/store/15/resource/271": {
+      "name": "Samhällsbyggnadskontoret",
+      "type": "http://purl.org/adms/publishertype/LocalAuthority"
+    },
     "https://catalog.trelleborg.se/store/2/resource/1": {
       "name": "Trelleborgs Kommun"
     },
@@ -1449,10 +1453,6 @@
     },
     "https://ror.org/033003e23": {
       "name": "University of Tampere",
-      "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
-    },
-    "https://ror.org/04ev03g22": {
-      "name": "SciLifeLab",
       "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
     },
     "https://ror.org/04gjptv97": {

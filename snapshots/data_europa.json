@@ -3080,7 +3080,7 @@
     ],
     "homepage": "https://www.upplandsvasby.se",
     "names": {
-      "und": "Gata/Parkenheten"
+      "und": "9"
     },
     "roles": [
       "creator"
@@ -3094,7 +3094,7 @@
     ],
     "homepage": "https://www.upplandsvasby.se",
     "names": {
-      "und": "Geodataenheten"
+      "und": "11"
     },
     "roles": [
       "creator"
@@ -3108,7 +3108,7 @@
     ],
     "homepage": "https://www.upplandsvasby.se",
     "names": {
-      "und": "Idrotts- och fritidsavdelning"
+      "und": "13"
     },
     "roles": [
       "creator"
@@ -4115,7 +4115,8 @@
       "sv": "Samhällsbyggnadskontoret"
     },
     "roles": [
-      "creator"
+      "creator",
+      "publisher"
     ],
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/LocalAuthority"
@@ -6040,21 +6041,6 @@
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
   },
-  "https://ror.org/04ev03g22": {
-    "catalogue": [
-      "oppnadata"
-    ],
-    "homepage": "https://scilifelab.se",
-    "names": {
-      "en": "SciLifeLab",
-      "sv": "SciLifeLab"
-    },
-    "roles": [
-      "publisher"
-    ],
-    "same_as": [],
-    "type": "http://purl.org/adms/publishertype/Academia-ScientificOrganisation"
-  },
   "https://ror.org/04gjptv97": {
     "catalogue": [
       "oppnadata"
@@ -6932,16 +6918,6 @@
     ],
     "same_as": []
   },
-  "mailto:geografisk.information@trafikverket.se": {
-    "catalogue": [
-      "geodata-se"
-    ],
-    "names": {},
-    "roles": [
-      "rightsHolder"
-    ],
-    "same_as": []
-  },
   "mailto:gis.support@jordbruksverket.se": {
     "catalogue": [
       "geodata-se"
@@ -7123,16 +7099,6 @@
     ],
     "same_as": []
   },
-  "mailto:lastkajen@trafikverket.se": {
-    "catalogue": [
-      "geodata-se"
-    ],
-    "names": {},
-    "roles": [
-      "rightsHolder"
-    ],
-    "same_as": []
-  },
   "mailto:lst-rb-externlstgissupport@lansstyrelsen.se": {
     "catalogue": [
       "geodata-se"
@@ -7161,18 +7127,6 @@
     ],
     "names": {
       "und": "Sveriges geologiska undersökning"
-    },
-    "roles": [
-      "rightsHolder"
-    ],
-    "same_as": []
-  },
-  "mailto:nvdb@trafikverket.se": {
-    "catalogue": [
-      "geodata-se"
-    ],
-    "names": {
-      "und": "Trafikverket"
     },
     "roles": [
       "rightsHolder"
@@ -7355,16 +7309,6 @@
     "names": {
       "und": "Sveriges geologiska undersökning"
     },
-    "roles": [
-      "rightsHolder"
-    ],
-    "same_as": []
-  },
-  "mailto:trafikverket@trafikverket.se": {
-    "catalogue": [
-      "geodata-se"
-    ],
-    "names": {},
     "roles": [
       "rightsHolder"
     ],
