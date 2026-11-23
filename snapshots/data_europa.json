@@ -3080,7 +3080,7 @@
     ],
     "homepage": "https://www.upplandsvasby.se",
     "names": {
-      "und": "9"
+      "und": "Gata/Parkenheten"
     },
     "roles": [
       "creator"
@@ -3094,7 +3094,7 @@
     ],
     "homepage": "https://www.upplandsvasby.se",
     "names": {
-      "und": "11"
+      "und": "Geodataenheten"
     },
     "roles": [
       "creator"
@@ -3108,7 +3108,7 @@
     ],
     "homepage": "https://www.upplandsvasby.se",
     "names": {
-      "und": "13"
+      "und": "Idrotts- och fritidsavdelning"
     },
     "roles": [
       "creator"
@@ -3827,6 +3827,20 @@
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/NonProfitOrganisation"
   },
+  "https://anslutna.se/#organization": {
+    "catalogue": [
+      "oppnadata"
+    ],
+    "homepage": "https://anslutna.se/",
+    "names": {
+      "sv": "Anslutna"
+    },
+    "roles": [
+      "publisher"
+    ],
+    "same_as": [],
+    "type": "http://purl.org/adms/publishertype/Company"
+  },
   "https://apotekarsocieteten.museum/": {
     "catalogue": [
       "oppnadata"
@@ -4059,8 +4073,7 @@
       "sv": "Kommunstyrelsens kontor"
     },
     "roles": [
-      "creator",
-      "publisher"
+      "creator"
     ],
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/LocalAuthority"
@@ -4115,8 +4128,7 @@
       "sv": "Samhällsbyggnadskontoret"
     },
     "roles": [
-      "creator",
-      "publisher"
+      "creator"
     ],
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/LocalAuthority"

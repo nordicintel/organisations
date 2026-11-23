@@ -1,6 +1,6 @@
 {
   "count": 1037,
-  "generated": "2026-11-09",
+  "generated": "2026-11-23",
   "organisation": {
     "SE0123456789": {
       "id": "SE0123456789",
@@ -9110,7 +9110,6 @@
     "SE2021005414": {
       "alias": [
         "IAF:s öppna data",
-        "Inspektionen för Arbetslöshetsförsäkring",
         "Inspektionen för arbetslöshetsförsäkringen",
         "Inspektionen för arbetslöshetsförsäkringen (IAF)"
       ],
@@ -9133,7 +9132,7 @@
         "label": "Statlig enhet"
       },
       "organisation_type": "NationalAuthority",
-      "registered_label": "INSPEKTIONEN FÖR ARBETSLÖSHETSFÖRSÄKRING",
+      "registered_label": "INSPEKTIONEN FÖR ARBETSLÖSHETSFÖRSÄKRINGEN",
       "same_as": [
         "https://catalog.iaf.se/store/1/resource/1"
       ],
@@ -25343,7 +25342,7 @@
       "source": [
         "scb_bulk"
       ],
-      "status": "active"
+      "status": "deregistered"
     },
     "SE2220002451": {
       "established": "2008-01-11",

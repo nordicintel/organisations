@@ -1363,7 +1363,7 @@
     "ftgstat": "1",
     "jestat": "1",
     "legal_form": "81",
-    "name": "INSPEKTIONEN FÖR ARBETSLÖSHETSFÖRSÄKRING",
+    "name": "INSPEKTIONEN FÖR ARBETSLÖSHETSFÖRSÄKRINGEN",
     "postort": "KATRINEHOLM",
     "registered": "2003-06-07"
   },
@@ -5272,7 +5272,7 @@
     "registered": "2008-01-11"
   },
   "2220002444": {
-    "ftgstat": "1",
+    "ftgstat": "9",
     "jestat": "1",
     "legal_form": "83",
     "name": "SÖDERTÖRNS MILJÖ-OCH HÄLSOSKYDDSFÖRBUND",

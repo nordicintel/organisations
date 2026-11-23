@@ -1139,6 +1139,10 @@
       "name": "Kommun Kartan",
       "type": "http://purl.org/adms/publishertype/NonProfitOrganisation"
     },
+    "https://anslutna.se/#organization": {
+      "name": "Anslutna",
+      "type": "http://purl.org/adms/publishertype/Company"
+    },
     "https://apotekarsocieteten.museum/": {
       "name": "The Swedish Pharmaceutical Society",
       "type": "http://purl.org/adms/publishertype/NationalAuthority"
@@ -1173,14 +1177,6 @@
     },
     "https://catalog.molndal.se/store/1/resource/46": {
       "name": "System och stöd, Ekonomi och hållbarhetsstyrning, stadsledningsförvaltningen, Mölndals stad"
-    },
-    "https://catalog.sodertalje.se/store/12/resource/236": {
-      "name": "Kommunstyrelsens kontor",
-      "type": "http://purl.org/adms/publishertype/LocalAuthority"
-    },
-    "https://catalog.sodertalje.se/store/15/resource/271": {
-      "name": "Samhällsbyggnadskontoret",
-      "type": "http://purl.org/adms/publishertype/LocalAuthority"
     },
     "https://catalog.trelleborg.se/store/2/resource/1": {
       "name": "Trelleborgs Kommun"
