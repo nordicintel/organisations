@@ -1291,7 +1291,6 @@
   },
   "http://dataportal.se/organisation/SE2021006297": {
     "catalogue": [
-      "nsip-se",
       "oppnadata"
     ],
     "identifier": "2021006297",
@@ -6808,7 +6807,9 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {},
+    "names": {
+      "und": "Länsstyrelserna - Förvaltningsobjekt Miljöskydd"
+    },
     "roles": [
       "rightsHolder"
     ],
@@ -7106,16 +7107,6 @@
     "names": {
       "und": "Sveriges geologiska undersökning"
     },
-    "roles": [
-      "rightsHolder"
-    ],
-    "same_as": []
-  },
-  "mailto:lst-rb-externlstgissupport@lansstyrelsen.se": {
-    "catalogue": [
-      "geodata-se"
-    ],
-    "names": {},
     "roles": [
       "rightsHolder"
     ],
