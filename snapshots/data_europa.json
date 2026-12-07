@@ -5304,18 +5304,6 @@
     ],
     "same_as": []
   },
-  "https://metadatakatalog.huddinge.se/store/13/resource/554": {
-    "catalogue": [
-      "oppnadata"
-    ],
-    "names": {
-      "sv": "Lantmäteriet"
-    },
-    "roles": [
-      "publisher"
-    ],
-    "same_as": []
-  },
   "https://metadatakatalog.huddinge.se/store/19/resource/222": {
     "catalogue": [
       "oppnadata"
@@ -5336,46 +5324,7 @@
       "sv": "Länsstyrelsen"
     },
     "roles": [
-      "creator",
-      "publisher"
-    ],
-    "same_as": [],
-    "type": "http://purl.org/adms/publishertype/NationalAuthority"
-  },
-  "https://metadatakatalog.huddinge.se/store/5/resource/14": {
-    "catalogue": [
-      "oppnadata"
-    ],
-    "names": {
-      "sv": "Sveriges hjärtstartarregister"
-    },
-    "roles": [
-      "publisher"
-    ],
-    "same_as": []
-  },
-  "https://metadatakatalog.huddinge.se/store/5/resource/15": {
-    "catalogue": [
-      "oppnadata"
-    ],
-    "names": {
-      "sv": "MCF - Myndigheten för Civilt Försvar"
-    },
-    "roles": [
-      "publisher"
-    ],
-    "same_as": [],
-    "type": "http://purl.org/adms/publishertype/NationalAuthority"
-  },
-  "https://metadatakatalog.huddinge.se/store/5/resource/17": {
-    "catalogue": [
-      "oppnadata"
-    ],
-    "names": {
-      "sv": "Skogsstyrelsen"
-    },
-    "roles": [
-      "publisher"
+      "creator"
     ],
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/NationalAuthority"
@@ -5389,19 +5338,6 @@
     },
     "roles": [
       "creator"
-    ],
-    "same_as": [],
-    "type": "http://purl.org/adms/publishertype/NationalAuthority"
-  },
-  "https://metadatakatalog.huddinge.se/store/5/resource/20": {
-    "catalogue": [
-      "oppnadata"
-    ],
-    "names": {
-      "sv": "SVOA"
-    },
-    "roles": [
-      "publisher"
     ],
     "same_as": [],
     "type": "http://purl.org/adms/publishertype/NationalAuthority"
@@ -6753,9 +6689,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Luftfartsverket"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -6775,9 +6709,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Naturvårdsverket"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -6807,9 +6739,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Länsstyrelserna - Förvaltningsobjekt Miljöskydd"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -6839,9 +6769,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Folkhälsomyndigheten"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -6901,9 +6829,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Statens geotekniska institut"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -6923,9 +6849,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Lantmäteriet"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -6995,9 +6919,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Socialstyrelsen"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7017,9 +6939,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Lidingö stad"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7049,9 +6969,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Botkyrka kommun"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7061,9 +6979,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Värmdö kommun"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7104,9 +7020,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Sveriges geologiska undersökning"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7116,9 +7030,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Statistikmyndigheten SCB - Statistiska centralbyrån"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7128,9 +7040,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Sveriges geologiska undersökning"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7180,9 +7090,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Myndigheten för civilt försvar"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7212,9 +7120,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Svenska Kraftnät"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7234,9 +7140,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Sveriges lantbruksuniversitet"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7266,9 +7170,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Skogsstyrelsen"
-    },
+    "names": {},
     "roles": [
       "creator",
       "rightsHolder"
@@ -7309,9 +7211,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Sveriges geologiska undersökning"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],
@@ -7321,9 +7221,7 @@
     "catalogue": [
       "geodata-se"
     ],
-    "names": {
-      "und": "Statistikmyndigheten SCB - Statistiska centralbyrån"
-    },
+    "names": {},
     "roles": [
       "rightsHolder"
     ],

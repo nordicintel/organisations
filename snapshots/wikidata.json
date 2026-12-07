@@ -2992,7 +2992,10 @@
     "kind": "myndighet",
     "label": "Postverket",
     "label_en": "Postverket",
-    "names": [],
+    "names": [
+      "Generalpoststyrelsen",
+      "Kungliga Postverket"
+    ],
     "replaced_by": [
       "Q3482100"
     ]
@@ -6846,7 +6849,6 @@
     "label": "Vimmerby kommun",
     "label_en": "Vimmerby Municipality",
     "names": [
-      "Vimmerby",
       "Vimmerbys kommun"
     ],
     "orgnr": "2120000787",

@@ -1286,28 +1286,6 @@
       "name": "Lidingö stad",
       "type": "http://purl.org/adms/publishertype/LocalAuthority"
     },
-    "https://metadatakatalog.huddinge.se/store/13/resource/554": {
-      "name": "Lantmäteriet"
-    },
-    "https://metadatakatalog.huddinge.se/store/5/resource/12": {
-      "name": "Länsstyrelsen",
-      "type": "http://purl.org/adms/publishertype/NationalAuthority"
-    },
-    "https://metadatakatalog.huddinge.se/store/5/resource/14": {
-      "name": "Sveriges hjärtstartarregister"
-    },
-    "https://metadatakatalog.huddinge.se/store/5/resource/15": {
-      "name": "MCF - Myndigheten för Civilt Försvar",
-      "type": "http://purl.org/adms/publishertype/NationalAuthority"
-    },
-    "https://metadatakatalog.huddinge.se/store/5/resource/17": {
-      "name": "Skogsstyrelsen",
-      "type": "http://purl.org/adms/publishertype/NationalAuthority"
-    },
-    "https://metadatakatalog.huddinge.se/store/5/resource/20": {
-      "name": "SVOA",
-      "type": "http://purl.org/adms/publishertype/NationalAuthority"
-    },
     "https://metadatakatalog.huddinge.se/store/5/resource/21": {
       "name": "SRV Återvinning AB",
       "type": "http://purl.org/adms/publishertype/Company"
@@ -1669,6 +1647,16 @@
       "same_as": [],
       "type": "Company"
     },
+    "http://dataportal.se/organisation/DCMI": {
+      "email": null,
+      "homepage": null,
+      "identifier": null,
+      "names": {
+        "en": "Dublin Core Metadata Initiative"
+      },
+      "same_as": [],
+      "type": "StandardisationBody"
+    },
     "http://dataportal.se/organisation/ETSI": {
       "email": null,
       "homepage": null,
@@ -1688,6 +1676,17 @@
       },
       "same_as": [],
       "type": "SupraNationalAuthority"
+    },
+    "http://dataportal.se/organisation/FOAF": {
+      "email": null,
+      "homepage": null,
+      "identifier": null,
+      "names": {
+        "en": "FOAF group",
+        "sv": "FOAF gruppen"
+      },
+      "same_as": [],
+      "type": "PrivateIndividual(s)"
     },
     "http://dataportal.se/organisation/OGC": {
       "email": null,
@@ -7572,6 +7571,16 @@
       },
       "same_as": [],
       "type": "NationalAuthority"
+    },
+    "http://dataportal.se/organisation/SEMIC": {
+      "email": null,
+      "homepage": "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre",
+      "identifier": null,
+      "names": {
+        "en": "SEMIC"
+      },
+      "same_as": [],
+      "type": "SupraNationalAuthority"
     },
     "http://dataportal.se/organisation/W3C": {
       "email": null,
